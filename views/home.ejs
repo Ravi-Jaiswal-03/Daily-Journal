@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%- include ("partials/header")-%>
+    <h1>Welcome to Daily Jurnal..</h1>
+    <p><%= startingcontent%></p>
+    <div>
+        <%post_arr.forEach(function(post){ %>
+
+            var  readmore = 
+            <h1><%=post.title%></h1>
+            <p>
+                <%=post.content.substring(0, 300)+"..."  %>
+                <a href="/topic/<%=post.title%>">Read more</a>
+            </p>
+        <%})%>
+
+        <div>
+
+        </div>
+
+    </div>
+    <!-- <%- include ("partials/footer")-%> -->
+
+</body>
+</html>
